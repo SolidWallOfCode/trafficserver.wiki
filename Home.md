@@ -1,0 +1,1 @@
+Solid Wall of Code's wiki. This serves to store notes used in various projects and thus has no internal organization. It's the best I found find for using github project pages with the limited text size for items there.
